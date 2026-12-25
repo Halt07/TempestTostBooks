@@ -2,6 +2,7 @@
 title: The Stormfire Divide Book 5
 order: 2
 author: bryan-christensen
+collections: sci-fi
 type: Young Adult Chapter Book
 released: Scheduled for January 1, 2027
 ---

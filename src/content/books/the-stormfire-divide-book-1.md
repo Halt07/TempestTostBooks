@@ -1,13 +1,14 @@
 ---
 title: The Stormfire Divide Book 1
 order: 9
-featured: yes
 author: bryan-christensen
+collections: sci-fi
 type: Young Adult Chapter Book
 released: January 1, 2026
 buy: https://www.amazon.com/Boy-Captured-Wind-Stormfire-Divide/dp/B0GBWW8GSS
 image: /images/books/the-boy-who-captured-the-wind.webp
 imageAlt: Cover of The Boy Who Captured the Wind
+crop: 38%
 ---
 
 A sky-fall. A hidden world. A power beginning to wake.

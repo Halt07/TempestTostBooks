@@ -2,6 +2,7 @@
 title: Of Hooks and Hands
 order: 6
 author: bryan-christensen
+collections: epic-adventures
 type: Book
 released: July 10, 2026
 buy: https://www.amazon.com/Hooks-Hands-Bryan-Christensen/dp/B0H5J4GQV1

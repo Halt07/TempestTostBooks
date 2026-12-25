@@ -1,13 +1,14 @@
 ---
 title: The Stormfire Divide Book 2
 order: 8
-featured: yes
 author: bryan-christensen
+collections: sci-fi
 type: Young Adult Chapter Book
 released: April 3, 2026
 buy: https://www.amazon.com/gp/product/B0GSKBVJJY
 image: /images/books/the-girl-who-spoke-to-stone.webp
 imageAlt: Cover of The Girl Who Spoke to Stone
+crop: 25%
 ---
 
 Fen Syrir only wanted to fix his wings and return home to the cloud city of Cirruss.

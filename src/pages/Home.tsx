@@ -56,6 +56,7 @@ export const Home = () => (
             </article>
           ))}
         </div>
+        <p className="older">Looking for something for older readers? <Link to="/collections/older-readers">Browse our books for older readers</Link></p>
       </div>
     </section>
 

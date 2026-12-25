@@ -3,6 +3,7 @@ title: The Con-Speare-acy
 order: 12
 featured: yes
 author: bryan-christensen
+collections: epic-adventures
 type: Children's Chapter Book
 released: June 2025
 buy: https://www.amazon.com/Speare-acy-Tempest-Society-Bryan-Christensen/dp/B0FDWNC4ZB/

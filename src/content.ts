@@ -1,6 +1,7 @@
 // Loads the Markdown files in src/content. Each file's name is its web address:
 // books/the-con-speare-acy.md is shown at /books/the-con-speare-acy
 import { marked } from 'marked';
+import collectionData from './content/collections.json';
 
 interface Entry {
   slug: string; title: string; order: number; body: string; image?: string; imageAlt: string;
@@ -9,6 +10,8 @@ interface Entry {
 }
 export interface Book extends Entry {
   type: string; released: string; author: string; languages?: string; buy?: string; featured: boolean;
+  /** The slugs of the collections it belongs to. */
+  collections: string[];
   /** Who the book is for, shown under its title in lists. */
   audience?: string;
 }
@@ -44,13 +47,19 @@ function load<T extends Entry>(files: Record<string, string>, extra: (fields: Re
 export const books = load<Book>(
   import.meta.glob<string>('./content/books/*.md', { query: '?raw', import: 'default', eager: true }),
   (fields, need) => ({
-    type: need('type'), released: need('released'), author: need('author'), languages: fields.languages, audience: fields.audience, buy: fields.buy, featured: fields.featured === 'yes',
+    type: need('type'), released: need('released'), author: need('author'), languages: fields.languages, audience: fields.audience,
+    collections: fields.collections?.split(',').map((name) => name.trim()) ?? [], buy: fields.buy, featured: fields.featured === 'yes',
   }),
 );
 export const authors = load<Author>(
   import.meta.glob<string>('./content/authors/*.md', { query: '?raw', import: 'default', eager: true }),
   (fields) => ({ website: fields.website, popular: fields.popular }),
 );
+
+/** Groups of books, each with its own page. One without any books yet is left out. */
+export const collections = collectionData
+  .map((c) => ({ ...c, books: books.filter((b) => b.collections.includes(c.slug)) }))
+  .filter((c) => c.books.length > 0);
 
 export const toHtml = (markdown: string) => marked.parse(markdown, { async: false });
 

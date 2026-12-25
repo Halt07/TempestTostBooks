@@ -1,0 +1,17 @@
+[
+  {
+    "slug": "epic-adventures",
+    "title": "Epic Adventures",
+    "intro": "Embark on epic quests, encounter magical beings, and explore uncharted territories in our collection of adventurous tales."
+  },
+  {
+    "slug": "sci-fi",
+    "title": "Sci-Fi Marvels",
+    "intro": "Dive into futuristic worlds, encounter alien species, and witness intergalactic journeys in our sci-fi masterpieces."
+  },
+  {
+    "slug": "older-readers",
+    "title": "Older Readers",
+    "intro": "Stories written for older readers. These books may contain mature content."
+  }
+]

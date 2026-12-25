@@ -1,7 +1,9 @@
 ---
 title: The Eye of Anubis
 order: 1
+featured: yes
 author: bryan-christensen
+collections: epic-adventures
 type: Book
 released: Coming soon
 languages: English, French (L’Oeil d’Anubis), Italian (L’Occhio di Anubi)

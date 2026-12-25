@@ -73,6 +73,8 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
 .highlights h3 { font-size: 24px; margin: 46px 0 32px; }
 .highlights p { margin: 0; max-width: 420px; }
 
+.older { margin: 48px 0 0; }
+
 .gallery { padding-block: 70px 40px; }
 .gallery h2 { padding-bottom: 36px; border-bottom: 1px solid; }
 .gallery > div { display: grid; grid-template-columns: 65fr 35fr 86fr; grid-template-rows: 263fr 257fr 187fr; gap: 40px; margin-top: 38px; aspect-ratio: 1040 / 760; }
@@ -86,6 +88,9 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
 .list-page { padding-block: 110px 40px; }
 .list-page h1 { font-size: clamp(40px, 5.8vw, 76px); }
 .intro { max-width: 760px; margin: 40px 0 0; font-size: 20px; }
+.collection-links { display: flex; flex-wrap: wrap; gap: 14px; margin-top: 36px; }
+.collection-links a { border: 1px solid; border-radius: 30px; padding: 10px 26px; text-decoration: none; }
+.collection-links a:hover { background: var(--light); color: var(--dark); }
 /* Whole pictures, whatever their shape. Each row is as tall as its tallest, with the bottoms and titles lined up */
 .cards { display: grid; grid-template-columns: repeat(3, 1fr); column-gap: 40px; margin-top: 80px; }
 .card { display: grid; grid-row: span 2; grid-template-rows: subgrid; margin-bottom: 64px; text-decoration: none; font: clamp(20px, 2.2vw, 32px)/1.25 var(--heading); letter-spacing: -0.02em; }

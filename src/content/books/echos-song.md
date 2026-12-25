@@ -1,7 +1,9 @@
 ---
 title: Echo’s Song
 order: 3
+featured: yes
 author: bryan-christensen
+collections: epic-adventures
 type: Book
 released: October 20, 2026
 ---

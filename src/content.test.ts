@@ -2,6 +2,7 @@
 import { existsSync } from 'node:fs';
 import { describe, expect, it } from 'vitest';
 import { authors, books, excerpt, parse } from './content';
+import collectionData from './content/collections.json';
 import text from './content/text.json';
 import { pageInfo, pages } from './pageInfo';
 import { MENU } from './site';
@@ -18,6 +19,10 @@ describe('content', () => {
   });
   it('gives every book and author a number for its order', () => {
     expect(entries.filter((e) => !Number.isFinite(e.order)).map((e) => e.slug)).toEqual([]);
+  });
+  it('only puts books in collections that exist', () => {
+    const known = collectionData.map((c) => c.slug);
+    expect(books.flatMap((b) => b.collections).filter((name) => !known.includes(name))).toEqual([]);
   });
   it('names an author file for every book', () => {
     expect(books.filter((b) => noPage(`/authors/${b.author}`)).map((b) => b.slug)).toEqual([]);
