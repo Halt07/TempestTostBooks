@@ -1,0 +1,33 @@
+import { useEffect } from 'react';
+import { Route, Routes, useLocation } from 'react-router';
+import { Layout } from './components/Layout';
+import { pageInfo } from './pageInfo';
+import { About } from './pages/About';
+import { AuthorPage, BookPage } from './pages/Details';
+import { Home } from './pages/Home';
+import { AuthorList, BookList, FeaturedList } from './pages/Lists';
+import { NotFound, Privacy } from './pages/Simple';
+
+export function App() {
+  const { pathname } = useLocation();
+  useEffect(() => {
+    document.title = pageInfo(pathname).title;
+    window.scrollTo(0, 0);
+  }, [pathname]);
+
+  return (
+    <Layout>
+      <Routes>
+        <Route path="/" element={<Home />} />
+        <Route path="/about" element={<About />} />
+        <Route path="/authors" element={<AuthorList />} />
+        <Route path="/authors/:slug" element={<AuthorPage />} />
+        <Route path="/featured" element={<FeaturedList />} />
+        <Route path="/books" element={<BookList />} />
+        <Route path="/books/:slug" element={<BookPage />} />
+        <Route path="/privacy" element={<Privacy />} />
+        <Route path="*" element={<NotFound />} />
+      </Routes>
+    </Layout>
+  );
+}
