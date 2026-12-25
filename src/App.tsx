@@ -7,6 +7,7 @@ import { AuthorPage, BookPage } from './pages/Details';
 import { Home } from './pages/Home';
 import { AuthorList, BookList, CollectionPage, FeaturedList } from './pages/Lists';
 import { NotFound, Privacy } from './pages/Simple';
+import { useSlideIn } from './useSlideIn';
 
 export function App() {
   const { pathname } = useLocation();
@@ -14,6 +15,7 @@ export function App() {
     document.title = pageInfo(pathname).title;
     window.scrollTo(0, 0);
   }, [pathname]);
+  useSlideIn(pathname); // after the scroll above, so it knows what's on screen
 
   return (
     <Layout>
