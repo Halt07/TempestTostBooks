@@ -1,5 +1,5 @@
 ---
-title: Of Hooks and Hands
+title: Of Hooks And Hands
 order: 6
 author: bryan-christensen
 collections: epic-adventures
