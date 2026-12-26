@@ -7,6 +7,8 @@ collections: epic-adventures
 type: Book
 released: Coming soon
 languages: English, French (L’Oeil d’Anubis), Italian (L’Occhio di Anubi)
+image: /images/books/the-eye-of-anubis.webp
+imageAlt: Cover of The Eye of Anubis
 ---
 
 A standalone book, coming soon.
