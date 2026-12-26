@@ -1,9 +1,9 @@
 ---
-title: The Stormfire Divide Book 1
+title: The Boy Who Captured the Wind
 order: 9
 author: bryan-christensen
 collections: sci-fi
-type: Young Adult Chapter Book
+type: Middle Grade Chapter Book
 released: January 1, 2026
 buy: https://www.amazon.com/Boy-Captured-Wind-Stormfire-Divide/dp/B0GBWW8GSS
 image: /images/books/the-boy-who-captured-the-wind.webp

@@ -2,7 +2,7 @@
 title: The Con-speare-acy Book 2
 order: 10
 author: bryan-christensen
-type: Children's Chapter Book
+type: Middle Grade Chapter Book
 released: October 2025
 buy: https://www.amazon.com/Shadows-Stage-Speare-acy-Bryan-Christensen/dp/B0FWBX4MQC/
 image: /images/books/shadows-of-the-stage.webp

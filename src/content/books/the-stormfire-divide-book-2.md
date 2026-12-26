@@ -1,9 +1,9 @@
 ---
-title: The Stormfire Divide Book 2
+title: The Girl Who Spoke to Stone
 order: 8
 author: bryan-christensen
 collections: sci-fi
-type: Young Adult Chapter Book
+type: Middle Grade Chapter Book
 released: April 3, 2026
 buy: https://www.amazon.com/gp/product/B0GSKBVJJY
 image: /images/books/the-girl-who-spoke-to-stone.webp
@@ -31,3 +31,5 @@ As tensions rise between sky and stone, Isha must find her place between two wor
 Because the earth is listening.
 
 And the stormfire is beginning to answer.
+
+This is the second installment in The Stormfire Divide series

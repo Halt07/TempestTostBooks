@@ -1,9 +1,9 @@
 ---
-title: The Stormfire Divide Book 3
+title: The Castle in the Clouds
 order: 7
 author: bryan-christensen
 collections: sci-fi
-type: Young Adult Chapter Book
+type: Middle Grade Chapter Book
 released: July 4, 2026
 buy: https://www.amazon.com/gp/product/B0H17ZF5BL
 image: /images/books/the-castle-in-the-clouds.webp
@@ -28,3 +28,5 @@ With thousands of lives hanging in the balance, Fen and Isha must combine invent
 Because the skies are changing.
 
 And if the stormfire cannot be contained, the fall of one city may only be the beginning.
+
+Join Fen and Isha in the third installment of The Stormfire Divide

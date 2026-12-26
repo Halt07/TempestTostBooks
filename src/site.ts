@@ -2,7 +2,7 @@
 export const SITE = {
   name: 'Tempest Tost Books',
   url: 'https://tempest-tost-books.net',
-  description: 'Tempest Tost Books is a book publisher focusing on the works of author Bryan Christensen.',
+  description: 'Tempest Tost Books publishes fantasy, adventure and sci-fi, mostly for middle-grade readers, focusing on the works of author Bryan Christensen.',
   email: 'TempestTost@sudomail.com',
   phone: '(385) 352-0205',
 };
