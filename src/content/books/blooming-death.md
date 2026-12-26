@@ -23,17 +23,13 @@ Char Ectair has spent two years inside the Pit, a slave mine buried beneath the 
 
 Escape should be impossible.
 
-The bloom waits beneath every tunnel.
-The guards outnumber hope.
-Beyond the mine lies seven days of lifeless desert with only five days of water.
+The bloom waits beneath every tunnel.&emsp;The guards outnumber hope.&emsp;Beyond the mine lies seven days of lifeless desert with only five days of water.
 
 But Char has spent years doing the one thing the Pit never noticed.
 
 Watching.
 
-Watching the guards.
-Watching the bloom.
-Watching the people around him.
+Watching the guards.&emsp;Watching the bloom.&emsp;Watching the people around him.
 
 When the system finally begins to crack, Char realizes that freedom will never belong to the strongest prisoner. It will belong to the first one who can convince broken people to trust each other again.
 

@@ -5,7 +5,7 @@ import { pageInfo } from './pageInfo';
 import { About } from './pages/About';
 import { AuthorPage, BookPage } from './pages/Details';
 import { Home } from './pages/Home';
-import { AuthorList, BookList, CollectionPage, FeaturedList } from './pages/Lists';
+import { AuthorList, BookList, CollectionPage, FeaturedList, SeriesList, SeriesPage, StandaloneList } from './pages/Lists';
 import { NotFound, Privacy } from './pages/Simple';
 import { useSlideIn } from './useSlideIn';
 
@@ -28,6 +28,9 @@ export function App() {
         <Route path="/books" element={<BookList />} />
         <Route path="/books/:slug" element={<BookPage />} />
         <Route path="/collections/:slug" element={<CollectionPage />} />
+        <Route path="/series" element={<SeriesList />} />
+        <Route path="/series/standalone" element={<StandaloneList />} />
+        <Route path="/series/:slug" element={<SeriesPage />} />
         <Route path="/privacy" element={<Privacy />} />
         <Route path="*" element={<NotFound />} />
       </Routes>

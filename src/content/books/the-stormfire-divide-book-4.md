@@ -3,6 +3,8 @@ title: Echoes of the Sundering
 order: 4
 featured: yes
 author: bryan-christensen
+series: The Stormfire Divide
+bookNumber: 4
 collections: sci-fi
 type: Middle Grade Chapter Book
 released: October 3, 2026

@@ -2,6 +2,8 @@
 title: The Castle in the Clouds
 order: 7
 author: bryan-christensen
+series: The Stormfire Divide
+bookNumber: 3
 collections: sci-fi
 type: Middle Grade Chapter Book
 released: July 4, 2026

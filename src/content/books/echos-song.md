@@ -3,6 +3,8 @@ title: Echo’s Song
 order: 3
 featured: yes
 author: bryan-christensen
+series: Prehistoric Pets
+bookNumber: 1
 collections: epic-adventures
 type: Middle Grade Chapter Book
 released: October 20, 2026
@@ -25,7 +27,7 @@ Thanks to a revolutionary cloning breakthrough, prehistoric animals have become 
 
 Then he meets Echo.
 
-Echo is unlike anything the scientists expected. He's small enough to be a family pet, but there's something unmistakably strange about him. His crest glows with an warm blue light, and when Alan sings to him, Echo answers with a haunting song of his own.
+Echo is unlike anything the scientists expected. He's small enough to be a family pet, but there's something unmistakably strange about him. His crest glows with a warm blue light, and when Alan sings to him, Echo answers with a haunting song of his own.
 
 For Alan, Echo isn't a scientific discovery.
 

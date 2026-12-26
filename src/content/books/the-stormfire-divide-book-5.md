@@ -2,6 +2,8 @@
 title: Boundless Horizons
 order: 2
 author: bryan-christensen
+series: The Stormfire Divide
+bookNumber: 5
 collections: sci-fi
 type: Middle Grade Chapter Book
 released: Scheduled for January 1, 2027

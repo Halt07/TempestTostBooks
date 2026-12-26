@@ -15,17 +15,24 @@ To add one, copy an existing file, rename it, edit it, and put its picture in `p
 
 - **Books** (`books/`): `order` sets the position (1 is first). `featured: yes` also shows it on Featured Books.
   `author` is the name of a file in `authors/`, without `.md`. `buy` can be left out; with it, the Amazon badge appears.
-  `languages` can be left out too, and then its line is hidden. `audience` (such as `For adult readers`) shows under the
+  `languages` can be left out too, and then its line is hidden. `audience` (such as `For teens and up`) shows under the
   title in lists.
   Without `image`, a "Cover coming soon" stand-in is shown. 6 x 9 covers (such as 1200 x 1800 pixels) line up best.
 - **Collections** (`collections.json`): groups of books, such as Sci-Fi Marvels, each with its own page and a button on
   All Books. To put a book in one, add its `slug` to the book's file: `collections: sci-fi`. For more than one, use
   commas: `collections: sci-fi, older-readers`. To make a new collection, copy a block and change its `slug`, `title`
   and `intro`. It stays hidden until a book uses it.
+  A collection with two or more books from the same series shows one card for the series instead of each book.
+- **Series**: add `series: The Stormfire Divide` and `bookNumber: 3` to a book's file. The series page is made for you, with
+  its books in order, and is linked from the Series page. Spell the name the same way in every book. Books without a
+  `series` are listed under Standalone Books. A series page uses its first book's description. To give it its own,
+  add a file named after the series to `src/content/series/`, such as `the-stormfire-divide.md`. It looks like a book's file:
+  `title` at the top, then the description. Any of them can be left out.
 - **Authors** (`authors/`): `popular` is the name of a file in `books/`, without `.md`. It and `website` can be left out.
 - **Cropping**: the wide picture at the top of a page is trimmed to fit. Add `crop: top`, `crop: bottom` or a height such
   as `crop: 20%` to choose the part that stays.
 - **Home, About and list introductions**: `text.json`.
+- **Wider gaps between sentences**: type `&emsp;` where you'd press Tab, such as `Watching the guards.&emsp;Watching the bloom.`
 - **Email, phone and the menu**: `src/site.ts`.
 - **Colors and fonts**: the top of `src/styles.css`.
 - **Slide-in effect**: `--slide-time` and `--slide-distance` in `src/styles.css`. What slides is listed in `src/useSlideIn.ts`.

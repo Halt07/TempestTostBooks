@@ -3,6 +3,8 @@ title: The Con-Speare-acy
 order: 12
 featured: yes
 author: bryan-christensen
+series: The Con-Speare-acy
+bookNumber: 1
 collections: epic-adventures
 type: Middle Grade Chapter Book
 released: June 2025

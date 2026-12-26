@@ -2,6 +2,8 @@
 title: The Girl Who Spoke to Stone
 order: 8
 author: bryan-christensen
+series: The Stormfire Divide
+bookNumber: 2
 collections: sci-fi
 type: Middle Grade Chapter Book
 released: April 3, 2026

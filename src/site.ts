@@ -13,6 +13,7 @@ export const MENU = [
   { label: 'Our Authors', to: '/authors' },
   { label: 'Featured Books', to: '/featured' },
   { label: 'All Books', to: '/books' },
+  { label: 'Series', to: '/series' },
 ];
 
 /** The web address of a file in public/, wherever the site is hosted. */

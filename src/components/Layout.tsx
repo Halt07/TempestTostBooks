@@ -47,7 +47,7 @@ export function Layout({ children }: { children: ReactNode }) {
         </div>
         <div>
           <p className="footer-title">Your Literary Escape</p>
-          <p>Subscribe to our newsletter.</p>
+          <p>Subscribe to our newsletter.<br />Parents and readers 13 and up.</p>
           <a className="button light" href={mailto('Newsletter: please sign me up')}>Sign up by email</a>
         </div>
         <address>

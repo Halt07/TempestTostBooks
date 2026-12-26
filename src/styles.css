@@ -88,6 +88,7 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
 .list-page { padding-block: 110px 40px; }
 .list-page h1 { font-size: clamp(40px, 5.8vw, 76px); }
 .intro { max-width: 760px; margin: 40px 0 0; font-size: 20px; }
+.series-text { margin-top: 40px; }
 .collection-links { display: flex; flex-wrap: wrap; gap: 14px; margin-top: 36px; }
 .collection-links a { border: 1px solid; border-radius: 30px; padding: 10px 26px; text-decoration: none; }
 .collection-links a:hover { background: var(--light); color: var(--dark); }

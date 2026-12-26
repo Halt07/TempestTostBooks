@@ -1,7 +1,7 @@
 import { Link, useParams } from 'react-router';
 import { Cover } from '../components/Cover';
 import { DetailPage } from '../components/DetailPage';
-import { authors, books } from '../content';
+import { authors, books, seriesPath } from '../content';
 import { asset } from '../site';
 import { NotFound } from './Simple';
 
@@ -23,6 +23,7 @@ export function BookPage() {
       {...book}
       {...links}
       facts={[
+        ...(book.series ? [{ label: 'Series', value: <Link to={seriesPath(book.series)}>{book.series}, Book {book.bookNumber}</Link> }] : []),
         { label: 'Project type', value: book.type },
         { label: 'Date', value: book.released },
         ...(book.languages ? [{ label: 'Available Languages', value: book.languages }] : []),
