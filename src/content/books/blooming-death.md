@@ -6,6 +6,7 @@ collections: older-readers
 type: Young Adult Novel
 audience: For teens and up
 released: September 26, 2026
+buy: https://www.amazon.com/Blooming-Death-Bryan-Christensen/dp/B0HFRG61FT
 image: /images/books/blooming-death.webp
 imageAlt: Cover of Blooming Death
 crop: 18%

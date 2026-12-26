@@ -8,6 +8,7 @@ bookNumber: 1
 collections: epic-adventures
 type: Middle Grade Chapter Book
 released: October 20, 2026
+buy: https://www.amazon.com/Echos-Song-Prehistoric-Bryan-Christensen/dp/B0HJ5Q56P9
 image: /images/books/echos-song.webp
 imageAlt: Cover of Echo’s Song
 crop: 9%

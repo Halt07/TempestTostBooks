@@ -7,7 +7,7 @@ bookNumber: 3
 collections: sci-fi
 type: Middle Grade Chapter Book
 released: July 4, 2026
-buy: https://www.amazon.com/gp/product/B0H17ZF5BL
+buy: https://www.amazon.com/Castle-Clouds-Stormfire-Divide/dp/B0H17ZF5BL/
 image: /images/books/the-castle-in-the-clouds.webp
 imageAlt: Cover of The Castle in the Clouds
 crop: 25%

@@ -7,6 +7,7 @@ bookNumber: 5
 collections: sci-fi
 type: Middle Grade Chapter Book
 released: Scheduled for January 1, 2027
+buy: https://www.amazon.com/Boundless-Horizons-Stormfire-Divide-Book-ebook/dp/B0HR8HFG62
 image: /images/books/boundless-horizons.webp
 imageAlt: Cover of Boundless Horizons
 crop: 22%

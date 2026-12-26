@@ -7,7 +7,7 @@ bookNumber: 2
 collections: sci-fi
 type: Middle Grade Chapter Book
 released: April 3, 2026
-buy: https://www.amazon.com/gp/product/B0GSKBVJJY
+buy: https://www.amazon.com/Girl-Spoke-Stone-Stormfire-Divide/dp/B0GSKBVJJY
 image: /images/books/the-girl-who-spoke-to-stone.webp
 imageAlt: Cover of The Girl Who Spoke to Stone
 crop: 25%

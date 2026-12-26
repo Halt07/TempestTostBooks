@@ -8,6 +8,7 @@ bookNumber: 4
 collections: sci-fi
 type: Middle Grade Chapter Book
 released: October 3, 2026
+buy: https://www.amazon.com/Echoes-Sundering-Stormfire-Divide-Christensen/dp/B0H7QJMPH4/
 image: /images/books/echoes-of-the-sundering.webp
 imageAlt: Cover of Echoes of the Sundering
 crop: 66%
