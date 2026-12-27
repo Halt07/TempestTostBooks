@@ -14,7 +14,7 @@ export const Home = () => (
         <Link to="/books" className="button">View Our Collection</Link>
       </section>
 
-      <Link to="/books" className="ticker" aria-label="New releases">
+      <Link to="/new-releases" className="ticker" aria-label="New releases">
         <span aria-hidden="true">
           {Array.from({ length: 8 }, (_, i) => <span key={i}>New Releases <Icon name="book" /> </span>)}
         </span>

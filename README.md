@@ -18,6 +18,11 @@ To add one, copy an existing file, rename it, edit it, and put its picture in `p
   `languages` can be left out too, and then its line is hidden. `audience` (such as `For teens and up`) shows under the
   title in lists.
   Without `image`, a "Cover coming soon" stand-in is shown. 6 x 9 covers (such as 1200 x 1800 pixels) line up best.
+- **New Releases**: lists every book released in the past 6 months, newest first, using the `released` line in its file.
+  Write the date like `October 3, 2026`. A book with `Scheduled for January 1, 2027` appears on that day, and one with
+  `Coming soon` isn't listed. The site is rebuilt every night to keep the list current; GitHub stops doing that after 60
+  days without a change to the repository, until you turn it back on under Actions. To change the 6 months, edit
+  `NEW_FOR_MONTHS` in `src/releases.ts`.
 - **Collections** (`collections.json`): groups of books, such as Sci-Fi Marvels, each with its own page and a button on
   All Books. To put a book in one, add its `slug` to the book's file: `collections: sci-fi`. For more than one, use
   commas: `collections: sci-fi, older-readers`. To make a new collection, copy a block and change its `slug`, `title`

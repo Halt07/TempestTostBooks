@@ -1,8 +1,12 @@
-# Tests, builds and publishes the site to GitHub Pages on every push to main
+# Tests, builds and publishes the site to GitHub Pages on every push to main, and every night
 name: Deploy to GitHub Pages
 on:
   push:
     branches: ["main"]
+  # Keeps New Releases up to date, just after midnight in Utah. The 6 AM run is a backup, as GitHub can skip one when it's busy
+  schedule:
+    - cron: "17 0,6 * * *"
+      timezone: "America/Denver"
   workflow_dispatch:
 permissions:
   contents: read

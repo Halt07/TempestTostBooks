@@ -14,6 +14,7 @@ export const pages: PageInfo[] = [
   { path: '/', title: `${SITE.name} | Book Publisher`, description: SITE.description },
   page('/about', 'About Us', excerpt(text.about)),
   page('/authors', 'Our Authors', text.authors),
+  page('/new-releases', 'New Releases', text.newReleases),
   page('/featured', 'Featured Books', text.featured),
   page('/books', 'All Books', text.books),
   page('/privacy', 'Privacy Policy', `Privacy policy for visitors to ${SITE.name}.`),

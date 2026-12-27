@@ -5,4 +5,6 @@ import react from '@vitejs/plugin-react';
 export default defineConfig({
   base: `${process.env.BASE_PATH ?? ''}/`,
   plugins: [react()],
+  // For New Releases. A fixed date keeps the page the same in the browser as it was built; the nightly build moves it on
+  define: { __BUILD_DATE__: JSON.stringify(new Date().toLocaleDateString('en-CA', { timeZone: 'America/Denver' })) },
 });

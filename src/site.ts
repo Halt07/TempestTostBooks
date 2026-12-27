@@ -11,6 +11,7 @@ export const MENU = [
   { label: 'Home', to: '/' },
   { label: 'About Us', to: '/about' },
   { label: 'Our Authors', to: '/authors' },
+  { label: 'New Releases', to: '/new-releases' },
   { label: 'Featured Books', to: '/featured' },
   { label: 'All Books', to: '/books' },
   { label: 'Series', to: '/series' },

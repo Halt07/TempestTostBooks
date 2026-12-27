@@ -2,6 +2,7 @@ import { Link, useParams } from 'react-router';
 import { Card, CardGrid } from '../components/CardGrid';
 import { authors, Book, books, collections, series, standalone, toHtml } from '../content';
 import text from '../content/text.json';
+import { newReleases } from '../releases';
 import { SITE } from '../site';
 import { NotFound } from './Simple';
 
@@ -27,6 +28,15 @@ export const BookList = () => (
     </nav>
   </CardGrid>
 );
+
+export function NewReleases() {
+  const cards = newReleases(books, __BUILD_DATE__).map((b): Card => ({ ...b, note: b.released.replace(/^Scheduled for /, '') }));
+  return (
+    <CardGrid title="New Releases" intro={text.newReleases} folder="books" cards={cards}>
+      {cards.length === 0 && <p>Our next book is on its way. Until then, <Link to="/books">browse all of our books</Link>.</p>}
+    </CardGrid>
+  );
+}
 
 export const FeaturedList = () => (
   <CardGrid title="Featured Books" intro={text.featured} folder="books" cards={books.filter((b) => b.featured)} />

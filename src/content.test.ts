@@ -5,6 +5,7 @@ import { authors, books, excerpt, parse, series, seriesFiles } from './content';
 import collectionData from './content/collections.json';
 import text from './content/text.json';
 import { pageInfo, pages } from './pageInfo';
+import { newReleases, releaseDate } from './releases';
 import { MENU } from './site';
 
 const entries = [...books, ...authors];
@@ -19,6 +20,10 @@ describe('content', () => {
   });
   it('gives every book and author a number for its order', () => {
     expect(entries.filter((e) => !Number.isFinite(e.order)).map((e) => e.slug)).toEqual([]);
+  });
+  it('has release dates that can be read, or "Coming soon"', () => {
+    const wrong = books.filter((b) => b.released !== 'Coming soon' && !releaseDate(b.released));
+    expect(wrong.map((b) => `${b.slug}: ${b.released}`)).toEqual([]);
   });
   it('only puts books in collections that exist', () => {
     const known = collectionData.map((c) => c.slug);
@@ -54,6 +59,15 @@ describe('pages', () => {
 describe('helpers', () => {
   it('split settings from text, keeping colons in values', () => {
     expect(parse('x.md', '---\ntitle: One: Two\n---\n\nText')).toEqual({ fields: { title: 'One: Two' }, body: 'Text' });
+  });
+  it('read release dates', () => {
+    expect(['October 3, 2026', 'Scheduled for January 1, 2027', 'June 2025', 'Coming soon', 'Octobr 3, 2026'].map(releaseDate))
+      .toEqual(['2026-10-03', '2027-01-01', '2025-06-01', undefined, undefined]);
+  });
+  it('list the books from the past 6 months, newest first', () => {
+    const list = ['June 25, 2026', 'June 26, 2026', 'December 26, 2026', 'December 27, 2026', 'Coming soon'].map((released) => ({ released }));
+    expect(newReleases(list, '2026-12-26').map((b) => b.released)).toEqual(['December 26, 2026', 'June 26, 2026']);
+    expect(newReleases(list, '2027-01-31').map((b) => b.released)).toEqual(['December 27, 2026', 'December 26, 2026']);
   });
   it('make plain previews', () => {
     expect(excerpt('Some *slanted* [link](/a) text')).toBe('Some slanted link text');
