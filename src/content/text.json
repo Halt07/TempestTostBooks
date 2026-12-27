@@ -4,7 +4,7 @@
   "homeFocus": "With a focus on creativity and innovation, our exclusive publications bring captivating tales to life, engaging readers of all ages in the magic of storytelling.",
   "homeFeatured": "Discover our handpicked selection of captivating books that promise to ignite the spark of imagination and adventure in young hearts.",
   "highlights": [
-    { "icon": "quill", "title": "The Con-Speare-acy Series", "to": "/books/the-con-speare-acy", "text": "Join young sleuths on thrilling mysteries where the works of William Shakespeare hold the key to unraveling secrets and solving puzzles." },
+    { "icon": "quill", "title": "The Con-Speare-acy Series", "to": "/series/the-con-speare-acy", "text": "Join young sleuths on thrilling mysteries where the works of William Shakespeare hold the key to unraveling secrets and solving puzzles." },
     { "icon": "compass", "title": "Epic Adventures Await", "to": "/collections/epic-adventures", "text": "Embark on epic quests, encounter magical beings, and explore uncharted territories in our collection of adventurous tales." },
     { "icon": "atom", "title": "Sci-Fi Marvels", "to": "/collections/sci-fi", "text": "Dive into futuristic worlds, encounter alien species, and witness intergalactic journeys in our sci-fi masterpieces." }
   ],
