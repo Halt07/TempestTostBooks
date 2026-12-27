@@ -9,7 +9,7 @@ released: September 26, 2026
 buy: https://www.amazon.com/Blooming-Death-Bryan-Christensen/dp/B0HFRG61FT
 image: /images/books/blooming-death.webp
 imageAlt: Cover of Blooming Death
-crop: 18%
+crop: 60%
 ---
 
 Released on September 26, 2026.

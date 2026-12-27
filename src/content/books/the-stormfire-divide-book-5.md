@@ -10,7 +10,7 @@ released: Scheduled for January 1, 2027
 buy: https://www.amazon.com/Boundless-Horizons-Stormfire-Divide-Book-ebook/dp/B0HR8HFG62
 image: /images/books/boundless-horizons.webp
 imageAlt: Cover of Boundless Horizons
-crop: 22%
+crop: 56%
 ---
 
 The world is out of balance. And healing may be more dangerous than destruction.

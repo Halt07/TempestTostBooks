@@ -38,17 +38,12 @@ export function Layout({ children }: { children: ReactNode }) {
       <main id="main">{children}</main>
 
       <footer className="wrap footer">
-        <div className="footer-quote">
+        <div>
           <p className="footer-title">{SITE.name}</p>
           <blockquote>
             “Though his [book] cannot be lost,<br />Yet it shall be tempest-tost.”
             <cite>- Macbeth (Act 1, Scene 3)</cite>
           </blockquote>
-        </div>
-        <div>
-          <p className="footer-title">Your Literary Escape</p>
-          <p>Subscribe to our newsletter.<br />Parents and readers 13 and up.</p>
-          <a className="button light" href={mailto('Newsletter: please sign me up')}>Sign up by email</a>
         </div>
         <address>
           <p>
@@ -59,6 +54,13 @@ export function Layout({ children }: { children: ReactNode }) {
         <div>
           <p><Link to="/privacy">Privacy Policy</Link></p>
           <p>© {new Date().getFullYear()} by {SITE.name}.</p>
+        </div>
+        <div className='footer-newsletter'>
+          <p className="footer-title">Your Literary Escape</p>
+          <div className="newsletter-prompt">
+            <p>Subscribe to our newsletter.<br />Parents and readers 13 and up.</p>
+            <a className="button light" href={mailto('Newsletter: please sign me up')}>Sign up by email</a>
+          </div>
         </div>
       </footer>
     </>
