@@ -57,6 +57,7 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
 @media (prefers-reduced-motion: reduce) { .ticker > span { animation: none; } }
 .trio { display: grid; grid-template-columns: repeat(3, 1fr); margin-top: 110px; }
 .trio img { width: 100%; height: clamp(180px, 30vw, 520px); object-fit: cover; }
+.trio img:first-child { object-position: 64%; } /* keeps the title and name on the spine in view */
 .welcome { padding-block: 100px 90px; }
 .welcome .lead { max-width: 940px; margin: 48px 0 64px; font: clamp(22px, 2.5vw, 32px)/1.25 var(--heading); letter-spacing: -0.02em; }
 .inset { margin-left: clamp(0px, 7.8vw, 150px); }
@@ -166,6 +167,7 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
   .ticker { font-size: 52px; }
   .ticker .icon { width: 34px; height: 34px; }
   .trio { margin-top: 56px; }
+  .trio img:first-child { object-position: 42%; }
   .welcome { padding-block: 64px; }
   .featured { padding-bottom: 72px; }
   .featured-top { padding-block: 48px; }
