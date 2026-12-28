@@ -1,9 +1,11 @@
 /* Colors and fonts for the whole site */
 :root {
-  --page: #b5553a;
-  --dark: #95452f;
-  --paper: #fff;
-  --light: #f7f7f7;
+  --page: #12324c; /* the night sea behind most pages */
+  --dark: #0b2236; /* text on light parts, and the darkest panels */
+  --sea: #1a5266; /* the wave on the home page */
+  --paper: #f3f8f9; /* sea foam: the header, menu and top of the home page */
+  --light: #f3f8f9;
+  --glow: #f4b942; /* lantern light: buttons and links */
   --body: Helvetica, Arial, sans-serif;
   --heading: 'Questrial', sans-serif;
 }
@@ -20,8 +22,8 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
 /* As wide as the window, less a margin that grows to 120px */
 .wrap { width: calc(100% - 2 * clamp(24px, 9.375vw, 120px)); margin-inline: auto; }
 .wide { width: min(1840px, 100% - 2 * clamp(24px, 3.125vw, 40px)); margin-inline: auto; }
-.button { display: inline-block; background: var(--dark); color: #fff; padding: 12px 38px; border-radius: 30px; text-decoration: none; }
-.button:hover { background: #743423; }
+.button { display: inline-block; background: var(--glow); color: var(--dark); padding: 12px 38px; border-radius: 30px; text-decoration: none; }
+.button:hover { background: #ffd069; }
 .button.light { background: var(--light); color: var(--dark); }
 .button.light:hover { background: #fff; text-decoration: underline; }
 .oval { border: 1px solid; border-radius: 50%; padding: 14px 56px; font-size: 20px; }
@@ -42,7 +44,7 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
 .menu nav { display: flex; flex-direction: column; gap: 18px; margin: 100px 0 0 clamp(0px, 8vw, 110px); }
 .menu nav a { font: italic clamp(36px, 5vw, 49px)/1.15 var(--heading); letter-spacing: -0.03em; text-decoration: none; }
 .menu nav a:hover { text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 6px; }
-.menu nav a.active { color: var(--page); }
+.menu nav a.active { color: var(--sea); }
 
 .paper { background: var(--paper); color: var(--dark); }
 .hero { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 40px; align-items: start; padding-block: 56px 130px; }
@@ -64,8 +66,13 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
 .inset p { max-width: 660px; margin: 0 0 32px; }
 .inset img { width: 100%; height: clamp(260px, 40vw, 720px); object-fit: cover; margin-top: 32px; }
 
-.featured { background: var(--dark); padding-bottom: 150px; }
-.wave { display: block; width: 100%; height: 40px; fill: var(--paper); }
+.featured { background: var(--sea); padding-bottom: 150px; }
+.waves { position: relative; height: 72px; margin-top: -1px; overflow: hidden; background: var(--paper); }
+.waves svg { position: absolute; top: 0; left: 0; width: max(200%, 1800px); height: 90px; fill: var(--sea); animation: drift 45s linear infinite, bob 7s ease-in-out infinite alternate; }
+.waves svg:first-child { fill: color-mix(in srgb, var(--sea) 40%, var(--paper)); animation-duration: 70s, 9s; }
+@keyframes drift { to { translate: -50%; } }
+@keyframes bob { from { transform: translateY(-4px); } to { transform: translateY(4px); } }
+@media (prefers-reduced-motion: reduce) { .waves svg { animation: none; } }
 .featured-top { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 40px; align-items: start; padding-block: 72px 88px; border-bottom: 1px solid; }
 .featured-top p { margin: 0; max-width: 300px; }
 .featured-top .button { justify-self: end; }
@@ -92,13 +99,13 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
 .series-text { margin-top: 40px; }
 .collection-links { display: flex; flex-wrap: wrap; gap: 14px; margin-top: 36px; }
 .collection-links a { border: 1px solid; border-radius: 30px; padding: 10px 26px; text-decoration: none; }
-.collection-links a:hover { background: var(--light); color: var(--dark); }
+.collection-links a:hover { background: var(--glow); border-color: var(--glow); color: var(--dark); }
 /* Whole pictures, whatever their shape. Each row is as tall as its tallest, with the bottoms and titles lined up */
 .cards { display: grid; grid-template-columns: repeat(3, 1fr); column-gap: 40px; margin-top: 80px; }
 .card { display: grid; grid-row: span 2; grid-template-rows: subgrid; margin-bottom: 64px; text-decoration: none; font: clamp(20px, 2.2vw, 32px)/1.25 var(--heading); letter-spacing: -0.02em; }
 .card .cover { align-self: end; margin-bottom: 20px; }
 .card small { display: block; margin-top: 6px; font: 16px/1.5 var(--body); letter-spacing: 0; }
-.card:hover span { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 5px; }
+.card:hover span { color: var(--glow); text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 5px; }
 /* 2 / 3 holds the space until a picture loads and its own shape takes over */
 .cover { width: 100%; aspect-ratio: auto 2 / 3; }
 /* Stands in for a missing cover, in the shape of a 6 x 9 book */
@@ -107,8 +114,20 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
 
 .detail-top { position: relative; display: flex; align-items: end; min-height: clamp(320px, 62vw, 780px); max-height: calc(100vh - 103px); padding-bottom: 40px; }
 .detail-top img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
-.detail-top::after { content: ''; position: absolute; inset: 0; background: linear-gradient(rgb(181 85 58 / 0) 0%, rgb(181 85 58 / 0.55) 60%, var(--page) 100%); }
-.detail-top h1 { position: relative; z-index: 1; font-size: clamp(40px, 5.8vw, 76px); text-shadow: 0 0 24px rgb(80 30 15 / 0.6); }
+.detail-top::after { content: ''; position: absolute; inset: 0; z-index: 1; background: linear-gradient(transparent 0%, color-mix(in srgb, var(--page) 55%, transparent) 60%, var(--page) 100%); }
+.detail-top h1 { position: relative; z-index: 2; font-size: clamp(40px, 5.8vw, 76px); text-shadow: 0 0 24px rgb(5 18 30 / 0.8); }
+/* Mist parts from the middle as a book's page opens, curving down toward the bottom corners while the picture comes into focus.
+   Its layers are a left and right half of far mist, near mist, then fine spray */
+.misty { --parting: 2.8s cubic-bezier(0.45, 0.05, 0.55, 0.95) both; overflow: clip; }
+.misty img { inset: -10px; width: calc(100% + 20px); height: calc(100% + 20px); max-width: none; animation: focus var(--parting); } /* a little larger, to keep blurred edges out of sight */
+.mist i { --away: -1; position: absolute; inset: -30% 38% -8% -24%; z-index: 1; background: var(--mist) center / cover; mask-image: linear-gradient(to right, #000 55%, transparent); animation: part var(--parting), sink 2.8s ease-in both; }
+.mist i:nth-child(even) { --away: 1; inset: -30% -24% -8% 38%; mask-image: linear-gradient(to left, #000 55%, transparent); background-position: 20% 80%; }
+.mist i:nth-child(n + 3) { background-size: 190%; animation-duration: 2.1s; }
+.mist i:nth-child(n + 5) { background: var(--spray) center / 1200px; animation-duration: 3s; animation-timing-function: ease-out, ease-in; }
+@keyframes part { 35% { opacity: 1; } to { opacity: 0; translate: calc(var(--away) * 55%); } }
+@keyframes sink { to { transform: translateY(23%) rotate(calc(var(--away) * 7deg)) scale(1.25); } }
+@keyframes focus { from { filter: blur(5px) saturate(0.6) brightness(0.85); } to { filter: none; } }
+@media (prefers-reduced-motion: reduce) { .misty img { animation: none; } .mist { display: none; } }
 .detail-top.no-picture { min-height: 240px; }
 .detail { padding-block: 56px 40px; }
 .with-aside { display: grid; grid-template-columns: 1fr minmax(0, 420px); gap: clamp(40px, 8vw, 140px); align-items: start; }
@@ -116,6 +135,7 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
 .facts dt { font-size: 20px; margin-bottom: 10px; letter-spacing: 0; }
 .facts dd { margin: 0; }
 .prose { max-width: 680px; }
+.prose a, .facts a, .older a, .about p a, .simple p a, .list-page > p a { color: var(--glow); }
 /* Amazon's logo is dark, so it sits on white to stay readable */
 .amazon-badge { display: inline-block; background: #fff; border-radius: 10px; margin-top: 24px; }
 .amazon-badge img { width: 260px; height: auto; }
@@ -152,7 +172,15 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
 [data-slide] { --slide-time: 0.6s; --slide-distance: 40px; }
 [data-slide='waiting'] { opacity: 0; translate: 0 var(--slide-distance); }
 [data-slide='in'] { transition: opacity var(--slide-time) ease-out, translate var(--slide-time) ease-out; transition-delay: calc(var(--slide-order) * 90ms); }
-@media print { [data-slide] { opacity: 1; translate: none; } }
+
+/* Covers swirl in on lists of books: see useSwirl.ts. The covers fly outside their list, so the page trims them at its edges */
+main { overflow: clip; }
+[data-swirl='waiting'] > * { opacity: 0; }
+[data-swirl='in'] span { animation: fade-in 0.5s calc(var(--swirl-delay) + 0.8s) backwards; }
+.storm-coming .swirl .card > * { animation: fade-in 0.5s 3s backwards; }
+@keyframes fade-in { from { opacity: 0; } }
+
+@media print { [data-slide], [data-swirl] > * { opacity: 1; translate: none; } }
 
 @media (max-width: 760px) {
   .header .wrap { min-height: 84px; }

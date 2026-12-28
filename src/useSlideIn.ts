@@ -3,7 +3,7 @@ import { useEffect } from 'react';
 // What slides in. Book and author pages aren't listed, so they stay still.
 const SLIDES_IN = [
   '.trio img', '.welcome h2', '.welcome .lead', '.inset > *', '.featured-top > *', '.highlights article', '.older',
-  '.gallery h2', '.gallery img', '.card', '.about h2', '.about .button',
+  '.gallery h2', '.gallery img', '.cards:not(.swirl) .card', '.about h2', '.about .button',
 ].join();
 
 /**

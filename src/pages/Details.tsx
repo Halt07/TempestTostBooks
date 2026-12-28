@@ -22,6 +22,7 @@ export function BookPage() {
     <DetailPage
       {...book}
       {...links}
+      misty
       facts={[
         ...(book.series ? [{ label: 'Series', value: <Link to={seriesPath(book.series)}>{book.series}, Book {book.bookNumber}</Link> }] : []),
         { label: 'Project type', value: book.type },

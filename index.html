@@ -4,6 +4,10 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <!--head-->
+    <script>
+      // Hides book covers until src/useSwirl.ts blows them in. If that never happens, styles.css shows them after 3 seconds
+      if (!matchMedia('(prefers-reduced-motion: reduce)').matches) document.documentElement.classList.add('storm-coming');
+    </script>
   </head>
   <body>
     <div id="root"><!--app--></div>

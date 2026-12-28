@@ -5,6 +5,13 @@ import { asset } from '../site';
 
 const picture = (name: string, alt: string) => <img src={asset(`/images/site/${name}.webp`)} alt={alt} />;
 
+// The far wave, then the near one. Each shape is drawn twice, 1280 wide and ending as it began, so it can drift without a seam
+const wave = (height: number, shape: string) => `M0 ${height}${shape}${shape}V90H0Z`;
+const WAVES = [
+  wave(24, 'c100 18 210 20 330 6s190-24 300-15s220 28 330 16s220-25 320-7'),
+  wave(38, 'c110-20 200-22 320-10s200 26 320 16s200-28 320-19s210 33 320 13'),
+];
+
 export const Home = () => (
   <>
     <div className="paper">
@@ -38,9 +45,9 @@ export const Home = () => (
     </div>
 
     <section className="featured">
-      <svg className="wave" viewBox="0 0 1280 40" preserveAspectRatio="none" aria-hidden="true">
-        <path d="M0 0H1280V14C1190 8 1130 16 1050 14 970 14 950 34 880 34 760 38 690 28 600 22 520 16 450 12 380 10 320 12 290 26 240 24 180 18 100 18 40 24L0 18Z" />
-      </svg>
+      <div className="waves" aria-hidden="true">
+        {WAVES.map((d) => <svg key={d} viewBox="0 0 2560 90" preserveAspectRatio="none"><path d={d} /></svg>)}
+      </div>
       <div className="wrap">
         <div className="featured-top">
           <h2>Featured Books</h2>

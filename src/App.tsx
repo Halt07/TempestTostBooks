@@ -8,6 +8,7 @@ import { Home } from './pages/Home';
 import { AuthorList, BookList, CollectionPage, FeaturedList, NewReleases, SeriesList, SeriesPage, StandaloneList } from './pages/Lists';
 import { NotFound, Privacy } from './pages/Simple';
 import { useSlideIn } from './useSlideIn';
+import { useSwirl } from './useSwirl';
 
 export function App() {
   const { pathname } = useLocation();
@@ -16,6 +17,7 @@ export function App() {
     window.scrollTo(0, 0);
   }, [pathname]);
   useSlideIn(pathname); // after the scroll above, so it knows what's on screen
+  useSwirl(pathname);
 
   return (
     <Layout>

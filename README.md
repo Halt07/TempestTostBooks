@@ -41,6 +41,9 @@ To add one, copy an existing file, rename it, edit it, and put its picture in `p
 - **Email, phone and the menu**: `src/site.ts`.
 - **Colors and fonts**: the top of `src/styles.css`.
 - **Slide-in effect**: `--slide-time` and `--slide-distance` in `src/styles.css`. What slides is listed in `src/useSlideIn.ts`.
+- **Mist on book pages**: under `.mist` in `src/styles.css`. Its pictures are `mist.webp` and `spray.webp`.
+- **Waves on the home page**: their speed is under `.waves` in `src/styles.css`, and their shapes are at the top of `src/pages/Home.tsx`.
+- **Book storm**: covers swirl into place on lists of books. Its speed and size are at the top of `src/useSwirl.ts`. To turn it off, remove `useSwirl(pathname)` from `src/App.tsx` and the script from `index.html`.
 
 ## Publishing
 

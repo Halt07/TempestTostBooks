@@ -20,7 +20,7 @@ export const CardGrid = ({ title, intro, folder, cards, children }: {
     <h1>{title}</h1>
     {intro && <p className="intro">{intro}</p>}
     {children}
-    <div className="cards">
+    <div className={folder === 'authors' ? 'cards' : 'cards swirl'}>
       {cards.map((card) => (
         <Link key={card.slug} to={`/${card.folder ?? folder}/${card.slug}`} className="card">
           <Cover image={card.image} alt="" title={card.title} />
