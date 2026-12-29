@@ -206,4 +206,5 @@ main { overflow: clip; }
   .card { margin-bottom: 36px; }
   .with-aside .cover { max-width: 320px; }
   .footer { grid-template-columns: 1fr; gap: 32px; margin-top: 64px; }
+  .newsletter-prompt { flex-direction: column; gap: 24px; }
 }
