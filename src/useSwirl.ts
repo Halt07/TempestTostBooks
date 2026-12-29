@@ -4,7 +4,7 @@ import { useNavigationType } from 'react-router';
 // How the storm blows. Times are in milliseconds, turns are trips around the eye of the storm.
 const FLIGHT = 1400; // how long each cover is in the air
 const STAGGER = 500; // the last cover takes off this long after the first
-const STORM_SIZE = 9; // the most covers in the storm. Any others blow in when they're scrolled to
+const STORM_SIZE = 6; // the most covers in the storm. Any others blow in when they're scrolled to
 const LONGEST_WAIT = 1000; // for pictures to load before starting without them
 const STEPS = 30; // points along each path
 
