@@ -1,3 +1,6 @@
+/* TempestTost, the custom font for the name in the header. All rights reserved: see src/fonts */
+@font-face { font-family: 'TempestTost'; src: url('./fonts/TempestTost.woff2') format('woff2'); font-display: swap; }
+
 /* Colors and fonts for the whole site */
 :root {
   --page: #12324c; /* the night sea behind most pages */
@@ -34,7 +37,7 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
 
 .header { background: var(--paper); color: var(--dark); }
 .header .wrap { min-height: 103px; display: flex; align-items: center; justify-content: space-between; gap: 16px; }
-.header-name { display: flex; align-items: center; gap: 12px; font-size: 33px; letter-spacing: -0.04em; line-height: 1.1; }
+.header-name { display: flex; align-items: center; gap: 12px; font: min(42px, 4.4vw)/1.1 'TempestTost', var(--heading); text-decoration: none; }
 
 .menu { margin: 0 0 0 auto; width: min(588px, 100%); max-width: none; height: 100dvh; max-height: none; border: 0; padding: 0; background: var(--paper); color: var(--dark); }
 .menu::backdrop { background: rgb(0 0 0 / 0.6); }
@@ -191,7 +194,7 @@ main { overflow: clip; }
 
 @media (max-width: 760px) {
   .header .wrap { min-height: 84px; }
-  .header-name { font-size: 22px; }
+  .header-name { font-size: min(24px, 5.4vw); }
   .header-name img { width: 56px; height: 56px; }
   .oval, .menu-top .oval { padding: 8px 24px; font-size: 16px; }
   .menu-panel { padding-left: 24px; }
