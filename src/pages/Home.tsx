@@ -1,7 +1,7 @@
 import { Link } from 'react-router';
 import { Icon, IconName } from '../components/Icon';
 import text from '../content/text.json';
-import { asset } from '../site';
+import { asset, mailto } from '../site';
 
 const picture = (name: string, alt: string) => <img src={asset(`/images/site/${name}.webp`)} alt={alt} />;
 
@@ -10,6 +10,15 @@ const wave = (height: number, shape: string) => `M0 ${height}${shape}${shape}V90
 const WAVES = [
   wave(24, 'c100 18 210 20 330 6s190-24 300-15s220 28 330 16s220-25 320-7'),
   wave(38, 'c110-20 200-22 320-10s200 26 320 16s200-28 320-19s210 33 320 13'),
+];
+
+// Each picture leads to its book or series. The order sets where it goes: see .gallery in styles.css
+const GALLERY = [
+  { name: 'echo', alt: 'A young dinosaur with a glowing crest and sail, eating berries', title: 'Echo’s Song', to: '/books/echos-song' },
+  { name: 'castle', alt: 'A snow encrusted city floating in the clouds', title: 'The Stormfire Divide', to: '/series/the-stormfire-divide' },
+  { name: 'friends', alt: 'Three friends, one holding a silver compass', title: 'The Con-Speare-acy', to: '/series/the-con-speare-acy' },
+  { name: 'blooming-death', alt: 'A book on a desk beside a computer', title: 'Blooming Death', to: '/books/blooming-death' },
+  { name: 'london', alt: 'A foggy street lit by lamps', title: 'Of Hooks And Hands', to: '/books/of-hooks-and-hands' },
 ];
 
 export const Home = () => (
@@ -70,12 +79,16 @@ export const Home = () => (
     <section className="wrap gallery">
       <h2>Gallery</h2>
       <div>
-        {picture('gallery-1', 'Authors dressed in medieval attire')}
-        {picture('gallery-2', 'Leather bound book')}
-        {picture('gallery-3', 'Dragon emerging from book')}
-        {picture('gallery-4', 'Book next to computer')}
-        {picture('gallery-5', 'Authors at book signing')}
+        {GALLERY.map(({ name, alt, title, to }) => (
+          <Link key={name} to={to}>{picture(`gallery-${name}`, alt)}<span>{title}</span></Link>
+        ))}
       </div>
+    </section>
+
+    <section className="wrap school">
+      <h2>Want an author to visit your school?</h2>
+      <p>{text.schoolVisits}</p>
+      <a className="button" href={mailto('School visit')}>Ask about a visit</a>
     </section>
   </>
 );
